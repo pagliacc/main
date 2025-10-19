@@ -1,0 +1,103 @@
+[ids]
+
+*
+
+[main]
+capslock = layer(nav)
+tab = esc
+rightcontrol = tab
+b = rightalt
+rightalt = leftshift
+
+#[global]
+#default_layout = colemak
+#
+#[colemak:layout]
+#b =
+#
+#w = w
+#, = ,
+#s = r
+#a = a
+#c = d
+#g = g
+#q = q
+#e = f
+#] = ]
+#d = s
+#/ = /
+#; = o
+#' = '
+#r = p
+#f = t
+#t = b
+#u = l
+#. = .
+#j = n
+#k = e
+#p = ;
+#o = y
+#z = x
+#h = m
+#i = u
+#[ = [
+#v = v
+#l = i
+#m = h
+#n = k
+#x = c
+#y = j
+#102nd = z
+#
+#b =
+#
+#S-w = W
+#S-, = (
+#S-s = R
+#S-a = A
+#S-c = D
+#S-g = G
+#S-q = Q
+#S-e = F
+#S-] = >
+#S-d = S
+#S-/ = ?
+#S-; = O
+#S-' = "
+#S-r = P
+#S-f = T
+#S-t = B
+#S-u = L
+#S-. = )
+#S-j = N
+#S-k = E
+#S-p = :
+#S-o = Y
+#S-z = X
+#S-h = M
+#S-i = U
+#S-[ = <
+#S-v = V
+#S-l = I
+#S-m = H
+#S-n = K
+#S-x = C
+#S-y = J
+#S-102nd = Z
+
+[nav]
+j = left
+k = down
+l = up
+; = right
+
+u = kp7
+i = kp3
+o = kp9
+p = kp1
+
+/ = -
+S-/ = _
+. = =
+, = +
+m = *
